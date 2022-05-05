@@ -15,7 +15,7 @@ For example:
 </p>
 ```
 
-To speed up your workflow in HTML, I recommend Emmet (which should be included in your IDE). The code above could have been typed with this shorthand:
+To speed up your workflow in HTML, I recommend [Emmet](https://docs.emmet.io/cheat-sheet/) (which should be included in your IDE). The code above could have been typed with this shorthand:
 
 ``p > a[href="/"]{Click here to find out more}`` 
 
@@ -55,7 +55,7 @@ To debug your css, you can use the dev tools on your browser.
 
 <br>
 
-## Here are some syntax guidelines:
+### Here are some syntax guidelines:
 <br>
 
 **Use Allman Bracing for CSS**
@@ -110,7 +110,7 @@ To run the app in development mode, navigate to `src/main/client/` and then use 
 To run the app in production mode, run `mvn install` and start the Spring Boot app by navigating to `src/main/java/` and running Application.java. This will open in localhost:8082
 
 
-## Here are some syntax guidelines for JavaScript and React:
+### Here are some syntax guidelines for JavaScript and React:
 <br>
 
 **Use K&R Bracing**
@@ -177,7 +177,7 @@ const MyComponent = ({firstParam}) => {
 
 <br>
 
-## Some quick details about React:
+### Some quick details about React:
 <br>
 
 You're going to be using three hooks most of the time: ``useState``, ``useRef`` and ``useEffect``. 
